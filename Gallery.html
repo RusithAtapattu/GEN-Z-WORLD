@@ -1,0 +1,160 @@
+<!-- Choosing the language of the page -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Name of the website -->
+    <title>GEN-Z gaming</title>
+    <!-- Linking with the CSS pages -->
+    <link href="css/Mehara/student4g.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="css/Mehara/style.css">
+    
+   <style>
+       /* adding a background color of choice */
+       body {background-color: #6082B6}
+	
+       </style> 
+
+    
+</head>
+<body>
+    <header>
+       <header>
+       <!-- Navigation -->
+	<nav>
+	<!-- Adding the logo to the navigation bar -->
+	<img class="logo" src="Images/logo.png" alt="logo1">
+        <ul>
+            <li><a href="Main.html">Home</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            <li><a href="Sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Feedback</a></li>
+            <li><a href="About Us.html">About</a></li>
+        </ul>
+	</nav>
+    </header>
+    </header>
+  
+  
+    <div class="container">
+        <!-- Website topic -->
+  <div class="heading" id = "galleryt">Gallery</div>
+        
+ <!-- Adding images and descriptions -->       
+  <div class="images">
+    <img src="Images/Gallery/dota-2.jpg" alt="Dota 2 is a 2013 multiplayer online battle arena video game developed and published by Valve." />
+    <img src="Images/Gallery/pubg.jpg" alt="PUBG: Battlegrounds (PlayerUnknown's Battlegrounds) is a battle royale game developed and published by PUBG Studios, a subsidiary of Krafton." />
+    <img src="Images/Gallery/Valorant.jpg" alt="Valorant is a free-to-play first-person hero shooter developed and published by Riot Games, for Microsoft Windows. " />
+    <img src="Images/Gallery/Fortnite.jpg" alt="Fortnite is an online video game developed by Epic Games and released in 2017. " />
+    <img src="Images/Gallery/rocket_league.jpg" alt="Rocket League is a vehicular soccer video game developed and published by Psyonix." />
+  </div>
+  <div class="modal">
+        <span class="close"><i class="fas fa-times"></i></span>
+    <div class="modalContent">
+      <img src="" class="modalImg" />
+      <span class="modalTxt"></span>
+    </div>
+  </div>
+</div>
+    <!-- Gallery Text part that changes colour -->
+    <div id="gallerypage">
+		<p id="galtext">Esports, short for electronic sports, is a form of competition using video games. Esports often takes the form of organized, multiplayer video game competitions, particularly between professional players, individually or as teams. Competitors from different leagues or teams face off in the same games that are popular with at-home gamers: Dota 2, PUBG, Valorant, Fortnite, Rocket League, League of Legends, Counter-Strike, Call of Duty, Overwatch and Madden NFL, to name a few.</p> 
+		
+	    <!-- Changing background colour and text colour -->
+		<div class="selectDiv">
+			<div class="selections">
+				<div class="selectBox"></div>
+				<div class="changebg"><p>Change Background colour</p></div>
+				<select id="bgcolid" class="drpDown1" onchange="getbgchoice()" >
+					<option class="opt" value="Black">Black</option>
+					<option class="opt" value="Navy Blue">Navy Blue</option>
+					<option class="opt" value="Purple">Purple</option>
+					<option class="opt" value="Brown">Brown</option>
+					<option class="opt" value="Green">Green</option>
+				</select>
+	
+				<div class="selectBox2">
+				<div class="changetext"><p>Change text colour</p></div>
+				<select id="drp2" class="drpDown1" onchange="gettxtchoice()"> 
+					<option class="opt" value="white">White</option>
+					<option class="opt" value="#2c77d3">Blue</option>
+					<option class="opt" value="#F77E21">Orange</option>
+					<option class="opt" value="#F900BF">Pink</option>
+                    <option class="opt" value="#990000">Red</option>
+				</select>
+				</div>	
+			</div>
+		</div>
+		</div>
+    
+    
+    
+    
+    
+    
+ <!-- JavaScript part for changing background colour and text colour -->
+<script src="https://kit.fontawesome.com/7368c40b21.js" crossorigin="anonymous" ></script>
+<script src="js/Mehara/student4g.js" ></script>
+    <script>
+		//Function to select and change background colour using switch case method//
+		function getbgchoice(){
+		var selectedVal=document.getElementById("bgcolid").value;
+	
+		switch(selectedVal){
+			case "Black":
+				document.body.style.backgroundColor = "#000000";
+			break;
+			case "Navy Blue":
+			    document.body.style.backgroundColor = "#293462";
+			break;
+			case "Purple":
+				document.body.style.backgroundColor = "#B2A4FF";
+			break;
+			case "Brown":
+				document.body.style.backgroundColor = "#8E3200";
+			break;
+			default:
+				document.body.style.backgroundColor = "#00C897";
+		}
+		}
+		
+		//Function to select and change text colour using if else function//
+		function gettxtchoice(){
+				var selectedtxtColor = document.getElementById("drp2").value;
+					
+			if (selectedtxtColor == "white") {
+				document.body.style.color = selectedtxtColor;
+				removeProperty();
+			}else
+			if (selectedtxtColor == "#2c77d3") {	
+			    document.body.style.color = selectedtxtColor;
+			    removeProperty();
+			}else
+			if (selectedtxtColor == "#F77E21") {	
+				document.body.style.color = selectedtxtColor;
+				removeProperty();
+			}else
+			if (selectedtxtColor == "#F900BF") {	
+				document.body.style.color = selectedtxtColor;
+				removeProperty();
+            }else
+			if (selectedtxtColor == "#990000") {	
+				document.body.style.color = selectedtxtColor;
+				removeProperty();
+			}else {
+				document.body.style.color != selectedtxtColor;
+				removeProperty();
+				}
+		}
+        
+    </script>
+    
+    
+    
+    
+    
+</body>
+</html>

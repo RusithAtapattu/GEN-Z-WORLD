@@ -1,0 +1,156 @@
+.topnav { /* desinging the navigation bar */
+    background-color: black;
+    position: fixed;
+	top: 10px;
+    width:100%;
+}
+  
+.topnav a {
+    float: right;
+    color: white;
+    text-align: center;
+    padding: 18px 18px;
+    text-decoration: none;
+    font-size: 20px;
+	box-shadow: inset 0 0 0 0 #346465;
+}
+  
+.topnav-right { /* floating items of the navigation bar to right */
+    float: right;
+	overflow: hidden;
+	height:55px;
+}
+.topnav-right, a{
+	padding-bottom:5px;
+	float: right; 
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+	background-color:black;
+}
+.logo{
+	width:100px;
+	height:100px
+}
+
+.quizMain .quizHeader{
+    background: #0066CC;
+    border-radius: 5px 5px 0 0;
+    display: flex;
+	padding-top:20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.mainTitle{
+	color:white;
+	font-size: 50px;
+    font-weight: 600;
+	
+}
+
+.quizMain .quizHeader .timer{
+	color: #66B2FF;
+    background: black;
+    display: flex;
+    align-items: center;
+
+}
+.quizMain .quizHeader .timer .timerDesc{
+	font-weight: 400;
+    font-size: 17px;
+    user-select: none;
+}
+.quizMain .quizHeader .timer #timer{
+	font-size: 18px;
+    font-weight: 500;
+    height: 30px;
+    color: #fff;
+    line-height: 30px;
+    text-align: center;
+    
+}
+#Container1{
+    background-image: url("Pics/quizBackground.jpg");
+}
+#Container1 form .question{
+	font-size: 20px;
+    font-weight: 600;
+	color:#99CCFF;
+}
+
+#Container1 form .option .answers{
+    background: #0066CC;
+	color:black;
+	font-weight: 600;
+    padding: 8px 15px;
+    font-size: 17px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+#Container1 form .option .answers:hover{
+	color:#99CCFF;
+    background: black;
+}
+#Container1 form .button{
+    margin: 0 10px;
+    height: 45px;
+    padding: 0 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+	color: black;
+    background: #0080FF;
+}
+#Container1 form .button:hover{
+    color:white;
+	background: #0263ca;
+}
+.quizMain .backTop{
+    color:#7d807e;
+    padding:25px;
+    text-decoration: none;
+    text-align: center;
+}
+.quizMain .backTop:hover{
+    color: #0080FF;
+}
+
+.quizResult .resultTitle{
+    text-align: center;
+	font-size: 20px;
+    font-weight: 500;
+    padding:25px;
+	background-color:black;
+	color:white;
+}
+.quizResult .quizAnswers{
+    border: 1px solid black;
+    padding: 8px 15px;
+    font-size: 18px;
+
+}
+.quizResult .button{
+    margin: 0 10px;
+    height: 45px;
+    padding: 0 20px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+	color: black;
+    background: #0066CC;
+}
+.quizResult .button:hover{
+    color:white;
+	background: black;
+}

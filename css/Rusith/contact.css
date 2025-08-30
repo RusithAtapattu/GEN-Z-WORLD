@@ -1,0 +1,189 @@
+html{
+	scroll-behavior:smooth
+
+}
+#img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body {
+    overflow-x: hidden;
+    margin: 0%;
+    background-color: rgb(0, 71, 171);
+}
+
+}
+.third-menu-button{
+    border-left-style: none !important;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+#box1{
+    background: #202021;
+    min-height: 600px;
+    width: 80%;
+    margin: 10% auto 10% auto;
+    box-shadow: 4px 4px 2px rgba(0,0,0,1);
+    border-radius: 10px;
+    border-color: #830092;
+    border-style: solid;
+}
+
+.box2{
+    background: transparent;
+    min-height: 600px;
+    width: 50%;
+}
+
+.box2 #contactImg{
+    min-height: 600px;
+    background: url('images/contact_pic.jpg') ;
+    background-size: cover;
+    text-align: center;
+}
+
+.box2 h1{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-top: 40px; 
+}
+
+.box2 .qbox{
+	display: none;
+    margin-top: 10%;
+    text-align: center;
+}
+
+.box2 .qbox-show{
+	display: block;
+}
+
+
+.box2 .form{
+	display: block;
+    margin-top: 10%;
+    text-align: center;
+}
+
+.box2 .form-hide{
+	display: none;
+}
+
+.box2 .field{
+    margin-bottom: 15px;
+    left: 5%;
+}
+
+.box2 .field input,
+.box2 .field select,
+.box2 textarea{
+    background: #fff;
+    width: 80%;
+    border: solid 3px #000;
+    outline: none;
+    margin-bottom: 0;
+    padding: 10px;
+}
+
+
+.box2 textarea{
+    height: 160px;
+    resize: none;
+}
+
+.box2 .button2 button[type="submit"]{
+    margin-top: 5px;
+    padding: 15px;
+    width: 60%;
+    background: #000;
+    color: #fff;
+    font-size: 15px;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 5px;
+    cursor: pointer;
+    transition: all 0.1s ease-out;
+}
+
+.box2 .button2 button[type="submit"]:hover{
+    border: solid 3px #830092;
+    background: #212121;
+    color: #07b9ff;
+}
+
+.box2 .button2 button[type="submit"]:active{
+    border: solid 3px #830092;
+    background: #000;
+    color: #76ff03;
+}
+
+.box2 .error{
+    margin-top: 2px;
+    padding: 0px;
+    font-size: 12px;
+    text-align: left;
+    margin-left: 13%;
+    color: #d50000;
+    transition: all 0.5s ease;
+}
+
+
+.box2 .popup{
+    width: 450px;
+    min-height: 200px;
+    margin: auto;
+    border-radius: 20PX;
+    padding: 25px;
+    background: #000;
+}
+
+.box2 .popup h2{
+    margin: auto;
+    font-size: 30px;
+    color: #fff;
+}
+
+.popup .details{
+    margin: 20px 0 0;
+	text-align: left;
+    font-size: 15px;
+    color: #fff;
+}
+
+
+.box2 #confirm{
+	min-height: 60px;
+    margin-top: 15px;
+}
+
+.box2 #confirm table{
+    margin-top: 10px;
+    float: left;
+    width: 100%;
+    text-align: center;
+}
+
+.box2 #confirm table td{
+    padding:  0 20px;
+}
+
+.box2 #confirm a{
+    margin: auto;
+    text-decoration: none;
+    letter-spacing: 1px;
+    padding: 15px;
+	font-size: 20px;
+}
+
+.box2 .popuphide{
+    display: none;
+    opacity: 0;
+    transition: 0.5s;
+}

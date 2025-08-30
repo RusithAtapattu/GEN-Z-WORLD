@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/Rusith/contact.css">
+    <link rel="stylesheet" href="css/Rusith/main.css">
+	 <link rel="stylesheet" href="css/Rusith/style.css">
+    
+</head>
+
+<body>
+      <!----------------------- Back to top Button---------------------------------->
+      <button onclick="topFunction()" id="backToTop" title="Go to top">
+        <img src="Images/icon-256x256.png" alt="backToTop">
+    </button>
+
+
+    <!-------------------------Starts navigation---------------------------------------->
+    <div>
+        <div id="navigation">
+            <nav>
+			
+			<img class="logo" src="Pics/WebLogo.png" alt="logo1">
+			<ul>
+				<li><a href="Main.html">Home</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="Gallery.html">Gallery</a></li>
+            <li><a href="Sitemap.html">Sitemap</a></li>
+            <li><a href="contact.html">Feedback</a></li>
+            <li><a href="About Us.html">About</a></li>
+			</ul>
+			</nav>
+        </div>
+    </div>
+<!------------End navigation------------------------- -->
+    <section>
+
+        <div class="container">
+            <div id="box1">
+                <div class="box2" style="float:left">
+                    <div id="contactImg"></div>
+                </div>
+
+                <div class="box2" style="float:right">
+                    <h1>Send Us Your feedback</h1>
+
+                    <div class="qbox">
+                        <div>
+                            <h2>Confirmation</h2>
+                            <div id="details" class="details"></div>
+                        </div>
+                        <div id="confirm">
+                            <table>
+                                <tr>
+                                    <td><a class="button1" id="editBtn" onclick="editIt()">Edit</a></td>
+                                    <td><a class="button1" id="sendBtn" onclick="sendIt()">Send</a></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="qbox">
+                        <h2>Message Sent</h2>
+                        <div class="details">Thank You!</div>
+                        <a class="button1" id="okBtn" onclick="okButton()">OK</a>
+                    </div>
+
+
+                    <form id="form" class="form" onsubmit="return validation()">
+                        <div class="field">
+                            <input type="text" placeholder="Enter Your Name " id="name">
+                            <div class="error"></div>
+
+                        </div>
+                        <div class="field">
+                            <input type="text" placeholder="Enter Your Email" id="email" class="">
+                            <div class="error"></div>
+
+                        </div>
+                        
+                        <div class="field">
+                            <textarea id="message" placeholder="Enter Your Comment..." class=""></textarea>
+                            <div class="error"></div>
+
+                        </div>
+                        <div class="button2">
+                            <button type="submit" id="subBt">Submit</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="js/Rusith/backtop.js" async></script>
+    <script type="text/javascript" src="js/Rusith/contact.js"></script>
+
+
+    
+</body>
+
+</html>
